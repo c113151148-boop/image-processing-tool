@@ -1,0 +1,52 @@
+[
+  {
+    "file": "portrait_red_hat.png",
+    "name": "紅帽女士（Kodak 04）",
+    "tag": "單人"
+  },
+  {
+    "file": "group_class57.png",
+    "name": "團體合照（MIT+CMU 人臉測試集）",
+    "tag": "多人"
+  },
+  {
+    "file": "group_rafting.png",
+    "name": "泛舟（Kodak 14）",
+    "tag": "多人"
+  },
+  {
+    "file": "parrots.png",
+    "name": "鸚鵡（Kodak 23）",
+    "tag": "色彩"
+  },
+  {
+    "file": "moon.png",
+    "name": "月球表面（低對比）",
+    "tag": "增強"
+  },
+  {
+    "file": "lighthouse_noise.png",
+    "name": "燈塔＋椒鹽雜訊（Kodak 21）",
+    "tag": "去噪"
+  },
+  {
+    "file": "coins.png",
+    "name": "古希臘硬幣",
+    "tag": "分析"
+  },
+  {
+    "file": "sudoku.png",
+    "name": "斜拍的數獨（OpenCV）",
+    "tag": "文件"
+  },
+  {
+    "file": "page.png",
+    "name": "光照不均的書頁",
+    "tag": "文件"
+  },
+  {
+    "file": "cameraman.png",
+    "name": "攝影師（Cameraman）",
+    "tag": "灰階"
+  }
+]
