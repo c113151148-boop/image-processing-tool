@@ -5,9 +5,9 @@
 - **執行網址**：https://c113151148-boop.github.io/image-processing-tool/
 - **原始碼**：https://github.com/c113151148-boop/image-processing-tool
 - **介紹文件**：
-- **介紹文件（雲端備份）**：
-- **介紹影片**：
-- **介紹影片（雲端備份）**：
+- **介紹文件（雲端備份）**：https://drive.google.com/file/d/1LHMsNyPGXwYVmX04Sa0F3iEs-7ukKy64/view?usp=sharing
+- **介紹影片**：https://youtu.be/U4EYITy4-w4
+- **介紹影片（雲端備份）**：https://drive.google.com/file/d/1EbREsThcpJSkI3-MnhD4Q1BRl1GatXiw/view?usp=sharing
 
 ![主畫面](docs/screenshots/01_overview.jpg)
 
